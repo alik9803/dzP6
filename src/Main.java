@@ -8,7 +8,7 @@ class Summary {
     static double Average(double[] values) {
         double sum = 0;
         for (int i = 0; i < values.length; i++) {
-//            sum += values[i];
+            sum += values[i];
         }
         return sum / values.length;
     }
@@ -18,7 +18,7 @@ class Summary {
         for (int i = 0; i < values.length; i++) {
             if (!IsInRange(values[i], min, max)) {
                 count++;
-//            }
+            }
         }
         return count;
     }
